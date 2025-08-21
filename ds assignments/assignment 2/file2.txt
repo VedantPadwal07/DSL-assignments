@@ -1,0 +1,3 @@
+this is file 2
+this is content from file 2
+its all about file 2
